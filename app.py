@@ -1937,7 +1937,7 @@ with st.sidebar:
 # โหมดที่ 1: วิเคราะห์ไฟล์ DICOM จริงรอบที่ 1 & จำลองคาดการณ์
 # ==============================================================================
 if workspace_mode.startswith("📂"):
-    st.title("Virtual 3D Radiology & DICOM Series Viewer Workbench")
+    st.title("RadPhy-DSS (Radiological Physics Decision Support System)")
     st.write("ขั้นตอนที่ 1: วิเคราะห์ภาพยิงรอบแรก และจำลองหาพารามิเตอร์ที่ปลอดภัยตามหลัก ALARA ก่อนนำไปยิงจริงรอบ 2")
 
     uploaded_files = st.file_uploader(
